@@ -28,3 +28,4 @@
 2026-11-27 | Fri Decorative floors | digital_paper_epoxy | area: Chhatrapati Sambhajinagar
 2026-11-28 | Sat Process & FAQ | Aapki jagah par kitne din lagenge? (install time by place, fresh angle) | area: Pan-India
 2026-11-29 | Sun Brand day | Sirf floor nahi, poora system (repair, waterproofing, wall coating, coving, grouting) | area: Pune
+2026-11-30 | Mon Service spotlight | esd_flooring | area: Ahilyanagar

@@ -1,0 +1,10 @@
+{
+ "scenes": [
+  {"kind":"hook","title":"स्टैटिक से *इलेक्ट्रॉनिक्स* खराब?","chips":["स्टैटिक डिस्चार्ज","संवेदनशील उपकरण"],"body":"ESD Flooring है जवाब। स्वाइप करें।","photo":"stock/cleanroom.jpg"},
+  {"kind":"text","tag":"ESD FLOORING क्या है?","title":"स्टैटिक को *सुरक्षित* हटाए","body":"स्टैटिक-डिसिपेटिव फ़्लोर, जो स्टैटिक चार्ज को संवेदनशील उपकरणों से दूर ले जाता है।","photo":"stock/cleanroom-corridor.jpg"},
+  {"kind":"list","tag":"फ़ायदे","title":"क्यों *ESD Flooring*?","items":["स्टैटिक डिस्चार्ज से बचाव","सीमलेस, बिना जोड़","टिकाऊ और आसान सफ़ाई"],"photo":"stock/glossy-corridor.jpg"},
+  {"kind":"list","tag":"कहाँ लगता है","title":"इन जगहों के *लिए*","items":["इलेक्ट्रॉनिक्स असेंबली","फ़ार्मा क्लीनरूम","डेटा सेंटर"],"photo":"stock/factory-marked-floor.jpg"},
+  {"kind":"list","tag":"एक नज़र में","title":"ESD *Facts*","items":["मोटाई 2-4mm, इंस्टॉल 3-5 दिन","लाइफ़: 8-10 साल तक*","वारंटी: up to 2 साल*"],"note":"*सही मेंटेनेंस के साथ","photo":"stock/glossy-warehouse-2.jpg"},
+  {"kind":"cta","title":"अपने फ़्लोर का *ESD* कोटेशन","photo":"stock/cleanroom-corridor.jpg"}
+ ]
+}
