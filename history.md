@@ -30,3 +30,4 @@
 2026-11-29 | Sun Brand day | Sirf floor nahi, poora system (repair, waterproofing, wall coating, coving, grouting) | area: Pune
 2026-11-30 | Mon Service spotlight | esd_flooring | area: Ahilyanagar
 2026-12-01 | Tue Industry solution | automobile | area: Nashik
+2026-12-02 | Wed Comparison | Densi Polished Concrete vs Epoxy | area: Chhatrapati Sambhajinagar
