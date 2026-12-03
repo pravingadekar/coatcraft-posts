@@ -1,0 +1,8 @@
+{"scenes":[
+{"kind":"hook","title":"स्टीम क्लीनिंग: *हर* फ़्लोर पर सही?","chips":["भाप से सफ़ाई","कौन सा सिस्टम?"],"body":"सही सिस्टम चुनें। स्वाइप करें।","photo":"stock/food-plant.jpg"},
+{"kind":"text","tag":"मिथक","title":"हर फ़्लोर *स्टीम* नहीं झेलता","body":"जहाँ भाप से सफ़ाई होती है, वहाँ फ़्लोर सिस्टम सोच-समझकर चुनें। सफ़ाई का तरीक़ा सिस्टम के हिसाब से तय होता है।","photo":"stock/food-factory.jpg"},
+{"kind":"list","tag":"PU FLOORING","title":"*स्टीम* क्लीनिंग सेफ़","items":["स्टीम क्लीनिंग सेफ़","फ़ूड-ग्रेड ऑप्शन","थर्मल शॉक झेले"],"photo":"stock/cleanroom-corridor.jpg"},
+{"kind":"list","tag":"बाक़ी सिस्टम","title":"इनकी *सफ़ाई* कैसे?","items":["Industrial Epoxy: रेगुलर मॉपिंग","Metallic/3D Epoxy: मॉपिंग","तेज़ एसिड और एब्रेसिव से बचें"],"photo":"stock/roller-floor-worker.jpg"},
+{"kind":"grid","tag":"PU कहाँ लगता है","title":"ये *जगहें* PU के लिए","items":["फ़ूड इंडस्ट्री","फ़ार्मा","हॉस्पिटल","किचन","कोल्ड स्टोरेज"],"photo":"stock/glossy-corridor.jpg"},
+{"kind":"cta","title":"अपने फ़्लोर का *सही सिस्टम* चुनें","photo":"stock/spray-worker.jpg"}
+]}
