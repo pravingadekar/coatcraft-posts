@@ -33,3 +33,4 @@
 2026-12-02 | Wed Comparison | Densi Polished Concrete vs Epoxy | area: Chhatrapati Sambhajinagar
 2026-12-03 | Thu Myth vs fact | Steam cleaning: kaunsa floor safe hai? | area: Mumbai / Thane / Navi Mumbai
 2026-12-04 | Fri Decorative floors | flakes_epoxy | area: Raigad
+2026-12-05 | Sat Process & FAQ | Kaunsa floor kitna mota? (thickness by system, fresh angle) | area: Satara / Kolhapur / Sangli

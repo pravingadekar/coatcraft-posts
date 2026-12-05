@@ -1,0 +1,8 @@
+{"scenes":[
+{"kind":"hook","title":"फ़्लोर कितना *मोटा* चाहिए?","chips":["हल्का ट्रैफ़िक","भारी लोड"],"body":"मोटाई सिस्टम पर निर्भर है। स्वाइप करें।","photo":"stock/apply-selfleveling-workers.jpg"},
+{"kind":"list","tag":"हल्का और डेकोरेटिव","title":"पतले *सिस्टम*","items":["Roller Coating: 150-300 microns","Metallic Epoxy: 2mm-3mm","Flakes Epoxy: 2mm-4mm"],"photo":"stock/roller-tray-closeup.jpg"},
+{"kind":"list","tag":"इंडस्ट्रियल","title":"फ़ैक्टरी के *सिस्टम*","items":["Industrial Epoxy: 2mm-5mm","PU Flooring: 3mm-6mm","Chemical Resistant: 3mm-6mm"],"photo":"stock/factory-marked-floor.jpg"},
+{"kind":"list","tag":"हेवी ड्यूटी","title":"भारी *लोड* के लिए","items":["PU Concrete: 6mm-9mm","फ़ोर्कलिफ़्ट ट्रैफ़िक","थर्मल शॉक वाली जगह"],"photo":"stock/forklift-indoor.jpg"},
+{"kind":"text","tag":"कैसे चुनें","title":"मोटाई *कैसे* तय हो?","body":"लोड, ट्रैफ़िक और केमिकल एक्सपोज़र देखकर सही सिस्टम चुना जाता है।","photo":"stock/glossy-warehouse-1.jpg"},
+{"kind":"cta","title":"सही *मोटाई* चुनें","photo":"stock/glossy-warehouse-2.jpg"}
+]}
