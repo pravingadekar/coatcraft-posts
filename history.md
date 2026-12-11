@@ -36,3 +36,4 @@
 2026-12-05 | Sat Process & FAQ | Kaunsa floor kitna mota? (thickness by system, fresh angle) | area: Satara / Kolhapur / Sangli
 2026-12-06 | Sun Brand day | Seamless floor के 5 फ़ायदे (why seamless: easy cleaning, strength, chemical resistance, life, warranty) | area: Solapur / Baramati
 2026-12-10 | Thu Myth vs fact | Static se electronics ko nuksaan: ESD kya karta hai? | area: Nagpur / Vidarbha
+2026-12-11 | Fri Decorative floors | granule_epoxy | area: Jalgaon / Dhule / Jalna
