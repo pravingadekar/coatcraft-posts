@@ -1,0 +1,8 @@
+{"scenes":[
+{"kind":"hook","title":"फ़्लोर कितने *साल* चलेगा?","chips":["सिस्टम","मेंटेनेंस"],"body":"लाइफ़ सिस्टम के हिसाब से बदलती है। स्वाइप करें।","photo":"stock/yellow-glossy-floor.jpg"},
+{"kind":"list","tag":"कम ट्रैफ़िक","title":"*शुरुआती* सिस्टम","items":["Roller Coating: 3-5 साल*","Flakes Epoxy: 6-8 साल*","Wall Coating: 6-8 साल*"],"note":"*सही मेंटेनेंस के साथ","photo":"stock/flakes-texture.jpg"},
+{"kind":"list","tag":"इंडस्ट्रियल","title":"फ़ैक्टरी *सिस्टम*","items":["Industrial Epoxy: 8-10 साल*","Chemical Resistant: 8-10 साल*","PU Flooring: 10-12 साल*"],"note":"*सही मेंटेनेंस के साथ","photo":"stock/factory-marked-floor.jpg"},
+{"kind":"list","tag":"हेवी ड्यूटी","title":"सबसे *लंबी* लाइफ़","items":["PU Concrete: 12-15 साल*","Densi Polished: 15-20 साल*","वारंटी up to 1-2 साल*"],"note":"*सही मेंटेनेंस के साथ","photo":"stock/forklift-indoor.jpg"},
+{"kind":"text","tag":"ध्यान रखें","title":"लाइफ़ किस पर *निर्भर*?","body":"सिस्टम, लोड और रेगुलर मेंटेनेंस। सही सिस्टम चुनने से फ़्लोर लंबा चलता है।","photo":"stock/glossy-warehouse-2.jpg"},
+{"kind":"cta","title":"सही *सिस्टम* चुनें","photo":"stock/garage-dark-glossy.jpg"}
+]}
