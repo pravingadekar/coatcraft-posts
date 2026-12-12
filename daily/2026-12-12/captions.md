@@ -48,7 +48,7 @@ Pune | Pan-India service
 #epoxyflooring #industrialflooring #floorlife #panindia #coatcraftsolutions
 
 ## YouTube Short
-Title: Epoxy Flooring India | फ़्लोर कितने साल चलेगा? | CoatCraft Solutions #shorts
+Title: Epoxy Flooring India | कितने साल चलेगा? | CoatCraft Solutions #shorts
 
 Description:
 Epoxy Flooring और PU Flooring कितने साल चलती है, सिस्टम के हिसाब से। गुजरात, कर्नाटक, तेलंगाना, गोवा और मध्य प्रदेश सहित पूरे भारत में सर्विस।
