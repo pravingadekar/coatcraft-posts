@@ -1,0 +1,8 @@
+{"scenes":[
+{"kind":"hook","title":"फ़्लोर की *समस्या*, सही समाधान","chips":["दरार और धूल","पानी और केमिकल"],"body":"हर समस्या का अलग सिस्टम। स्वाइप करें।","photo":"stock/roller-floor-worker.jpg"},
+{"kind":"list","tag":"पुराना फ़्लोर","title":"दरार, धूल, *उखड़ी* कोटिंग","items":["समाधान: Floor Repair","1-3 दिन, नुकसान के हिसाब से","पूरा फ़्लोर बदले बिना मरम्मत"],"photo":"stock/floor-prep-worker.jpg"},
+{"kind":"list","tag":"पानी","title":"छत, टैंक, *गीला* एरिया","items":["समाधान: Epoxy Waterproofing","बिना जोड़ की मेम्ब्रेन","2-4 दिन में इंस्टॉल"],"photo":"stock/roller-tray-closeup.jpg"},
+{"kind":"list","tag":"केमिकल और तेल","title":"*केमिकल* और तेल के दाग","items":["Chemical Resistant: एसिड, अल्कली","Car Parking: टायर और तेल","स्पिल तुरंत साफ़ करें"],"photo":"stock/food-factory.jpg"},
+{"kind":"text","tag":"स्टैटिक","title":"इलेक्ट्रॉनिक्स और *स्टैटिक*","body":"समाधान: ESD Flooring। स्टैटिक चार्ज को सुरक्षित दूर ले जाता है। इलेक्ट्रॉनिक्स, फ़ार्मा क्लीनरूम और डेटा सेंटर के लिए।","photo":"stock/cleanroom.jpg"},
+{"kind":"cta","title":"अपनी *समस्या* बताइए","photo":"stock/parking-shiny.jpg"}
+]}
