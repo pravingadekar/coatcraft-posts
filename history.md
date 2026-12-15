@@ -40,3 +40,4 @@
 2026-12-12 | Sat Process & FAQ | Kaunsa floor kitne saal chalega? (expected life by system, fresh angle) | area: Pan-India
 2026-12-13 | Sun Brand day | फ़्लोर की समस्या, सही समाधान (problem to service map: repair, waterproofing, parking, chemical, ESD) | area: Pune
 2026-12-14 | Mon Service spotlight | chemical_resistant_flooring | area: Ahilyanagar
+2026-12-15 | Tue Industry solution | manufacturing | area: Nashik
