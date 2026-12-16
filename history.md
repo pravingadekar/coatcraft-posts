@@ -41,3 +41,4 @@
 2026-12-13 | Sun Brand day | फ़्लोर की समस्या, सही समाधान (problem to service map: repair, waterproofing, parking, chemical, ESD) | area: Pune
 2026-12-14 | Mon Service spotlight | chemical_resistant_flooring | area: Ahilyanagar
 2026-12-15 | Tue Industry solution | manufacturing | area: Nashik
+2026-12-16 | Wed Comparison | Metallic vs 3D Epoxy | area: Chhatrapati Sambhajinagar
