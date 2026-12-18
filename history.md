@@ -43,3 +43,4 @@
 2026-12-15 | Tue Industry solution | manufacturing | area: Nashik
 2026-12-16 | Wed Comparison | Metallic vs 3D Epoxy | area: Chhatrapati Sambhajinagar
 2026-12-17 | Thu Myth vs fact | Epoxy floor slippery hota hai? (anti-slip by system, fresh angle) | area: Mumbai / Thane / Navi Mumbai
+2026-12-18 | Fri Decorative floors | table_tops | area: Raigad
