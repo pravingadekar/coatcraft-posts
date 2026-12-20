@@ -1,0 +1,8 @@
+{"scenes":[
+{"kind":"hook","title":"कौन सा फ़्लोर, *कहाँ* लगाएँ?","chips":["फ़ैक्ट्री और वेयरहाउस","अस्पताल और घर"],"body":"जगह के हिसाब से सही सिस्टम। स्वाइप करें।","photo":"stock/forklift-indoor.jpg"},
+{"kind":"list","tag":"भारी काम","title":"वेयरहाउस, फ़ैक्ट्री, *ऑटो*","items":["Warehouse: Industrial Epoxy, PU Concrete","Manufacturing: Epoxy, PU Concrete","Automobile: Epoxy, PU Flooring"],"photo":"stock/factory-aisle-lines.jpg"},
+{"kind":"list","tag":"हाइजीन","title":"फ़ार्मा, फ़ूड, *अस्पताल*","items":["Pharma: ESD, PU Flooring","Food: PU, Chemical Resistant","Hospital: PU, Densi Polished"],"photo":"stock/cleanroom-corridor.jpg"},
+{"kind":"list","tag":"टेक और ठंड","title":"*ESD* और कोल्ड स्टोरेज","items":["Electronics: ESD, Industrial Epoxy","Data Center: ESD, Industrial Epoxy","Cold Storage: PU Concrete, PU"],"photo":"stock/glossy-corridor.jpg"},
+{"kind":"list","tag":"शोरूम और घर","title":"पार्किंग, शोरूम, *घर*","items":["Parking: Car Parking, Epoxy","Commercial: Metallic, Marble","Residential: Metallic, 3D Epoxy"],"photo":"stock/showroom-car-reflection.jpg"},
+{"kind":"cta","title":"अपनी जगह का *सिस्टम* पूछें","photo":"stock/glossy-warehouse-2.jpg"}
+]}
