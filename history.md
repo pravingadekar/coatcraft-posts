@@ -51,3 +51,4 @@
 2026-12-23 | Wed Comparison | Flakes vs Granule Epoxy | area: Pan-India
 2026-12-24 | Thu Myth vs fact | Epoxy sirf factory ke liye hai? (fresh angle: घर, शोरूम, ऑफ़िस के लिए डेकोरेटिव सिस्टम) | area: Pune
 2026-12-25 | Fri Decorative floors + Christmas | metallic_epoxy (fresh angle: फ़्लोर जो कमरे की पहचान बने) | area: Ahilyanagar
+2026-12-26 | Sat Process & FAQ | Warranty kis system par kitni? (fresh angle: 2 साल बनाम 1 साल वाले सिस्टम) | area: Nashik

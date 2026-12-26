@@ -1,0 +1,8 @@
+{"scenes":[
+{"kind":"hook","title":"किस फ़्लोर पर कितनी *वारंटी*?","chips":["2 साल तक","1 साल तक"],"body":"सिस्टम के हिसाब से जानिए। स्वाइप करें।","photo":"stock/factory-aisle-lines.jpg"},
+{"kind":"list","tag":"Up to 2 साल वारंटी*","title":"हेवी *इंडस्ट्रियल* सिस्टम","items":["Industrial Epoxy","PU Flooring","PU Concrete"],"note":"*सही मेंटेनेंस के साथ","photo":"stock/forklift-indoor.jpg"},
+{"kind":"list","tag":"Up to 2 साल वारंटी*","title":"*स्पेशल* ज़रूरत वाले सिस्टम","items":["ESD Flooring","Chemical Resistant","Car Parking Flooring"],"note":"*सही मेंटेनेंस के साथ","photo":"stock/cleanroom.jpg"},
+{"kind":"list","tag":"Up to 2 साल वारंटी*","title":"*डेकोरेटिव* सिस्टम","items":["Metallic Epoxy","3D Epoxy","Italian Marble Finish"],"note":"*सही मेंटेनेंस के साथ","photo":"stock/marbled-swirl.jpg"},
+{"kind":"list","tag":"Up to 1 साल वारंटी*","title":"*1 साल* वाले सिस्टम","items":["Densi Polished Concrete","Roller Coating","Flakes और Granule Epoxy"],"note":"*सही मेंटेनेंस के साथ","photo":"stock/power-trowel-worker.jpg"},
+{"kind":"cta","title":"अपने सिस्टम की *वारंटी* पूछें","photo":"stock/glossy-warehouse-2.jpg"}
+]}
